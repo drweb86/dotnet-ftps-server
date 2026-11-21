@@ -14,9 +14,10 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExposedDropdownMenu as ExposedDropdownMenuPopup
+import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
-import androidx.compose.material3.MenuAnchorType
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
@@ -120,7 +121,7 @@ fun PrivacyPolicyScreen(
                         trailingIcon = { ExposedDropdownMenuDefaults.TrailingIcon(expanded = menuOpen) },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .menuAnchor(MenuAnchorType.PrimaryNotEditable),
+                            .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryNotEditable),
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedTextColor = AppColors.text,
                             unfocusedTextColor = AppColors.text,
@@ -131,7 +132,7 @@ fun PrivacyPolicyScreen(
                             cursorColor = AppColors.accent,
                         ),
                     )
-                    ExposedDropdownMenu(
+                    ExposedDropdownMenuPopup(
                         expanded = menuOpen,
                         onDismissRequest = { menuOpen = false },
                     ) {

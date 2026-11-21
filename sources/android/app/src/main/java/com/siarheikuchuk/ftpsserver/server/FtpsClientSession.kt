@@ -874,7 +874,7 @@ class FtpsClientSession(
         }
     }
 
-    // Android 6–9 still enable TLS 1.0 and 1.1 by default. Offer only 1.2 and 1.3,
+    // Android 7–9 still enable TLS 1.0 and 1.1 by default. Offer only 1.2 and 1.3,
     // and only forward-secret AEAD suites. RC4, 3DES, CBC, and RSA key transport stay off.
     // Every connection is an SSLEngine from the session's SSLContext. SSLSocket and
     // SSLEngine keep separate session caches, so a TLS 1.2 resume would get a new id.

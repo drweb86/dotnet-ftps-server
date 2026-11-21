@@ -1,3 +1,10 @@
+# 2026.11.21
+(unpublished)
+
+## Changes
+- Android: Compose BOM 2026.11.01, AndroidX Lifecycle 2.11.1, and Android Gradle Plugin 9.5.2. Compose needs compileSdk 37.2 and minSdk 24, so Android 6.0 is no longer supported. Kotlin 2.4.21, Activity Compose 1.13.0, Core KTX 1.19.1, coroutines 1.11.0, DocumentFile 1.1.0, and Bouncy Castle PKIX 1.87 stay as they are. The third-party notice lists the APK libraries.
+- Tests: coverlet.collector 10.1.1. Avalonia 12.1.6, NLog 6.2.2, NLog.Extensions.Logging 6.3.0, and the other NuGet libraries were already current, so those notices stay as they are.
+
 # 2026.11.13
 
 ## Changes

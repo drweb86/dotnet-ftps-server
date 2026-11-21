@@ -76,7 +76,7 @@ class KeystoreCipher(context: Context) {
             createKey(strongBox = true)
             true
         } catch (e: Exception) {
-            // Referenced by name so API 23 devices do not load a class added in API 28.
+            // Referenced by name so devices below API 28 do not load a class added in API 28.
             if (e.javaClass.name != STRONGBOX_UNAVAILABLE) throw e
             false
         }

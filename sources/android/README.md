@@ -12,8 +12,9 @@ FOSS stores (F-Droid and similar) reject .NET/Avalonia APKs because they cannot 
 
 ## Requirements
 
-- minSdk 23 (Android 6.0)
-- compileSdk / targetSdk 36 (Android 16)
+- minSdk 24 (Android 7.0)
+- compileSdk 37.2
+- targetSdk 36 (Android 16)
 - JDK 21.0.12.1+1 (same OpenJDK build as the F-Droid builder; bytecode target stays 17)
 
 ## Product flavors
