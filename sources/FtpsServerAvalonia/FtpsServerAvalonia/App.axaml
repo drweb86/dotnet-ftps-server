@@ -4,7 +4,7 @@
              RequestedThemeVariant="Dark">
 
     <Application.Styles>
-        <FluentTheme />
+        <Fluent2Theme />
 		<StyleInclude Source="avares://FtpsServerAvalonia/Themes/TaskSectionExpander.axaml" />
 		<StyleInclude Source="avares://FtpsServerAvalonia/Themes/FormContent.axaml" />
 

@@ -1,9 +1,10 @@
-# 2026.11.21
+# 2026.12.17
 (unpublished)
 
 ## Changes
-- Android: Compose BOM 2026.11.01, AndroidX Lifecycle 2.11.1, and Android Gradle Plugin 9.5.2. Compose needs compileSdk 37.2 and minSdk 24, so Android 6.0 is no longer supported. Kotlin 2.4.21, Activity Compose 1.13.0, Core KTX 1.19.1, coroutines 1.11.0, DocumentFile 1.1.0, and Bouncy Castle PKIX 1.87 stay as they are. The third-party notice lists the APK libraries.
-- Tests: coverlet.collector 10.1.1. Avalonia 12.1.6, NLog 6.2.2, NLog.Extensions.Logging 6.3.0, and the other NuGet libraries were already current, so those notices stay as they are.
+- Avalonia 12.2.2 with the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The Avalonia third-party notice lists those versions.
+- Tests: Microsoft.NET.Test.Sdk 18.13.0 and xunit.runner.visualstudio 4.0.2. coverlet.collector 10.1.1, NLog 6.2.2, and NLog.Extensions.Logging 6.3.0 stay as they are.
+- Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, and AndroidX Core KTX 1.20.0. Lifecycle 2.11.1, Activity Compose 1.13.0, coroutines 1.11.0, DocumentFile 1.1.0, and Bouncy Castle PKIX 1.87 stay as they are. Compose needs compileSdk 37.2 and minSdk 24, so Android 6.0 is no longer supported. The third-party notice lists the APK libraries.
 
 # 2026.11.13
 
