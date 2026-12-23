@@ -24,7 +24,7 @@ namespace FtpsServerAvalonia.Services
                 {
                     var json = File.ReadAllText(SettingsFile);
                     var settings = JsonSerializer.Deserialize<AppSettings>(json) ?? new AppSettings();
-                    var migrate = HasPlaintextSecrets(settings);
+                    var migrate = HasPlaintextSecrets(settings) || NeedsLinuxSecretRewrite(settings);
                     UnprotectSecrets(settings);
                     blockSave = false;
                     if (migrate)
@@ -67,6 +67,15 @@ namespace FtpsServerAvalonia.Services
                 return true;
 
             return settings.Users?.Any(user => SecretProtector.IsPlaintextSecret(user.Password)) == true;
+        }
+
+        // TEMPORARY UNTIL 2027-06. DELETE THIS METHOD AFTER 2027-06.
+        private static bool NeedsLinuxSecretRewrite(AppSettings settings)
+        {
+            if (SecretProtector.NeedsLinuxSecretRewrite(settings.CertificatePassword))
+                return true;
+
+            return settings.Users?.Any(user => SecretProtector.NeedsLinuxSecretRewrite(user.Password)) == true;
         }
 
         private static void UnprotectSecrets(AppSettings settings)

@@ -148,7 +148,11 @@ class FtpsCertificateLoader(IFtpsServerLog log, IFtpsServerFileSystemProvider fi
         {
             try
             {
-                storedPassword = FtpsCertificatePasswordProtector.Unprotect(System.IO.File.ReadAllText(passwordFile));
+                var stored = System.IO.File.ReadAllText(passwordFile);
+                storedPassword = FtpsCertificatePasswordProtector.Unprotect(stored);
+                // TEMPORARY UNTIL 2027-06. DELETE THIS REWRITE AFTER 2027-06.
+                if (FtpsCertificatePasswordProtector.NeedsLinuxSecretRewrite(stored) && storedPassword is not null)
+                    System.IO.File.WriteAllText(passwordFile, FtpsCertificatePasswordProtector.Protect(storedPassword));
             }
             catch (Exception e)
             {

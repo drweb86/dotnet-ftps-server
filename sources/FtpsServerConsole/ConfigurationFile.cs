@@ -44,7 +44,11 @@ internal static class ConfigurationFile
                 return null;
             }
 
+            var rewriteLinuxSecrets = NeedsLinuxSecretRewrite(config);
             UnprotectSecrets(config, path);
+            // TEMPORARY UNTIL 2027-06. DELETE THIS REWRITE AFTER 2027-06.
+            if (rewriteLinuxSecrets)
+                Save(config, path);
             Logger.Info(Strings.Format(Strings.ConsoleConfigLoaded, path));
             return config;
         }
@@ -120,6 +124,14 @@ internal static class ConfigurationFile
         if (SecretProtector.IsPlaintextSecret(config.ServerSettings.CertificatePassword))
             return true;
         return config.Users.Any(user => SecretProtector.IsPlaintextSecret(user.Password));
+    }
+
+    // TEMPORARY UNTIL 2027-06. DELETE THIS METHOD AFTER 2027-06.
+    private static bool NeedsLinuxSecretRewrite(FtpsServerConfiguration config)
+    {
+        if (SecretProtector.NeedsLinuxSecretRewrite(config.ServerSettings.CertificatePassword))
+            return true;
+        return config.Users.Any(user => SecretProtector.NeedsLinuxSecretRewrite(user.Password));
     }
 
     private static FtpsServerConfiguration CopyWithProtectedSecrets(FtpsServerConfiguration config)

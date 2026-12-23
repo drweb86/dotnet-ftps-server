@@ -59,7 +59,7 @@ You can skip specifying certain parameters. In this case console will take it fr
 }
 ```
 
-Passwords in the configuration file can be stored in plaintext or encrypted. A configuration saved by the interactive setup encrypts `CertificatePassword` and every `Users[].Password` with an OS key (DPAPI on Windows, a key derived from the machine id on Linux); such values start with `enc::` and can only be read on the same machine and user. Plaintext values still load, so hand-written files keep working, but a warning is logged — save the file again from the interactive setup to encrypt it. macOS does not support this encryption; configuration files there stay plaintext and should be protected with file permissions.
+Passwords in the configuration file can be stored in plaintext or encrypted. A configuration saved by the interactive setup encrypts `CertificatePassword` and every `Users[].Password` with an OS key (DPAPI on Windows, a per-user key file on Linux); such values start with `enc::` and can only be read by the same user. Plaintext values still load, so hand-written files keep working, but a warning is logged — save the file again from the interactive setup to encrypt it. macOS does not support this encryption; configuration files there stay plaintext and should be protected with file permissions.
 
 | Parameter                               | Required  | Default value | Remarks                                                                                                                 |
 |-----------------------------------------|-----------|---------------|-------------------------------------------------------------------------------------------------------------------------|
