@@ -18,8 +18,8 @@ android {
         applicationId = "com.siarheikuchuk.ftpsserver"
         minSdk = 24
         targetSdk = 36
-        val defaultVersionCode = 20261113
-        val defaultVersionName = "2026.11.13"
+        val defaultVersionCode = 20261228
+        val defaultVersionName = "2026.12.28"
         versionCode = findProperty("appVersionCode")?.toString()?.toIntOrNull() ?: defaultVersionCode
         versionName = findProperty("appVersionName")?.toString()?.takeIf { it.isNotBlank() } ?: defaultVersionName
         buildConfigField("boolean", "SCREENSHOTS", if (screenshots) "true" else "false")

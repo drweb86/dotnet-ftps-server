@@ -65,10 +65,16 @@ function ConvertTo-FastlaneChangelog([string]$Markdown) {
             continue
         }
         if ($trimmed -match '^-\s+(.+)$') {
-            $Matches[1].Trim()
+            $item = $Matches[1].Trim()
+            if ($item -match '(?i)\bAndroid\b') {
+                $item
+            }
             continue
         }
-        $trimmed.Trim()
+        $plain = $trimmed.Trim()
+        if ($plain -match '(?i)\bAndroid\b') {
+            $plain
+        }
     }
 
     $joined = ($lines -join "`n").Trim()

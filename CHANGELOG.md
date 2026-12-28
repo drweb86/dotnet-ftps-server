@@ -1,5 +1,4 @@
 # 2026.12.28
-(unpublished)
 
 ## Changes
 - Avalonia 12.2.2 with the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. DialogHost.Avalonia is 0.12.4, HarfBuzzSharp is 15.0.0.100, Tmds.DBus.Protocol is 0.95.2, and Microsoft.Extensions.Logging and Microsoft.Extensions.DependencyInjection are 11.0.1. The Console, Windows, and Avalonia third-party notices list those versions.
