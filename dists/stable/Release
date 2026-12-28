@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 18:51:32 +0000
+Description: FTPS Server APT Repository
+Label: FtpsServer
+Origin: FtpsServer
+Suite: stable
+MD5Sum:
+ 2a29073cb70b5e1bbef8673ecd34980e              190 Release
+ fce5a61b26a8d71119d94812358758ff              655 main/binary-amd64/Packages
+ 84f7e43bd24e18e5501a331a3bdfbe57              476 main/binary-amd64/Packages.gz
+ d660297aa5a167155d7c1e079a814693              655 main/binary-arm64/Packages
+ 452f4a84f63008eda67d9fc63af17f80              477 main/binary-arm64/Packages.gz
+SHA1:
+ 8ae65700fea20c8f62d200b3ba59e8eae0fa5d94              190 Release
+ c6d42416036b9ebde4f24f318af6e87c7657c69f              655 main/binary-amd64/Packages
+ dacfa1306420f2922855e8e76b5eafe18a209ebd              476 main/binary-amd64/Packages.gz
+ 035d2ec6ca5af22593a89a96f52e94ca9771f618              655 main/binary-arm64/Packages
+ 821d4304b9b20180b7e95f61835c734b8506e87f              477 main/binary-arm64/Packages.gz
+SHA256:
+ cc895001adfa935887c646cf74abb0e41246fb8ea445dd234cbe11bc68f345c1              190 Release
+ a8294ccbed36e71f1f270190aa11b375c201be5747262819a2466e6deaf216e7              655 main/binary-amd64/Packages
+ 35a4b4f3d1d003f885bba9dd0ba7d6cf8cec91bf98e34c51a4394f55f1d82844              476 main/binary-amd64/Packages.gz
+ ac22159e236dd92c2712f9e9f46607cfe99b7d2df040bc1f6be26133d6a5249c              655 main/binary-arm64/Packages
+ 6275ef6540c909620ce81864f43f98a64226947d011c2e2fb1e5c569be10d5b8              477 main/binary-arm64/Packages.gz
+SHA512:
+ d16573f5b38789051331c897b411b5d51bafcf66a3477fa1b087d238fcc91ea5ba4f4d800be37b8b1936d2f57bed47e2c6a9840ad46ed5445a4329a10e783b49              190 Release
+ 9780e8c70846a5715f8912a13982d93422d6196e05ee0fecbc868d711c50fc6f16e3b3d022211fd57f9e9c7db4be50c55eec85b7f231d28e03e5474979b33006              655 main/binary-amd64/Packages
+ 9485f9e8fc51231e5d3a83a2bc36b8a59fb29133ded4eeeb9796913acd45c7eb27c80a91997219a7d77797da5623dadf25103aac4c742a7b685845c6ef9cff12              476 main/binary-amd64/Packages.gz
+ 8e3f6d8cf038d266c39c2d50412bd715ede898a63f4a43b5dfae873d3bc3578aed1f4b3a93ecd5d6664793d7c0d0309c58737a54c628abd43430ce9d252fd0f2              655 main/binary-arm64/Packages
+ 4bdc6321df4a8b6535f1f25124d83ce57cbbd7c43b2b24a3f696cf46eec3b95de0680703ea5c072449a19bbee1575b8c638fc64ea3ef7230deaba39816278b92              477 main/binary-arm64/Packages.gz

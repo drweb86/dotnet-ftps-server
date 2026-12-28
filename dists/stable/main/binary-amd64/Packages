@@ -1,0 +1,18 @@
+Package: ftps-server
+Version: 2026.12.28
+Architecture: amd64
+Maintainer: Siarhei Kuchuk <https://github.com/drweb86>
+Installed-Size: 114970
+Depends: libc6, libgcc-s1, libstdc++6, libx11-6, libfontconfig1, fonts-noto-color-emoji
+Filename: pool/main/ftpsserver_2026.12.28_linux_amd64.deb
+Size: 42338348
+MD5sum: accae111b3126881d2f3ebe0b7acf390
+SHA1: a78bf48b3b8ebfa0d29b15a850cb6c5e97f3031d
+SHA256: 62b7bbc5f8166037187ef61c19b6f403db663bc0686f686bb9d289a87f4467e2
+Section: net
+Priority: optional
+Homepage: https://github.com/drweb86/dotnet-ftps-server
+Description: FTPS (FTP over TLS) server for sharing files between devices
+License: CC0-1.0
+Vendor: none
+
