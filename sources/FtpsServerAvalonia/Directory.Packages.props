@@ -16,6 +16,13 @@
     <PackageVersion Include="Avalonia.Android" Version="12.2.2" />
     <PackageVersion Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <PackageVersion Include="MessageBox.Avalonia" Version="12.1.0" />
+    <PackageVersion Include="DialogHost.Avalonia" Version="0.12.4" />
+    <PackageVersion Include="HarfBuzzSharp" Version="15.0.0.100" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0.100" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.macOS" Version="15.0.0.100" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.WebAssembly" Version="15.0.0.100" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Win32" Version="15.0.0.100" />
+    <PackageVersion Include="Tmds.DBus.Protocol" Version="0.95.2" />
     <PackageVersion Include="Xamarin.AndroidX.Core.SplashScreen" Version="1.2.0.3" />
     <PackageVersion Include="Xamarin.AndroidX.Core.Core.Ktx" Version="1.19.1" />
   </ItemGroup>

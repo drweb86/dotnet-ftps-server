@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using System.Diagnostics;
+using System.Runtime.CompilerServices;
 using System.Text;
 
 namespace FtpsServerLibrary.Tests.FluentFtp;
@@ -112,7 +113,10 @@ static class HostProbe
 
 sealed class WslFactAttribute : FactAttribute
 {
-    public WslFactAttribute()
+    public WslFactAttribute(
+        [CallerFilePath] string? sourceFilePath = null,
+        [CallerLineNumber] int sourceLineNumber = -1)
+        : base(sourceFilePath, sourceLineNumber)
     {
         Timeout = 300000;
         if (!HostProbe.HasWsl)
@@ -122,7 +126,10 @@ sealed class WslFactAttribute : FactAttribute
 
 sealed class AndroidEmulatorFactAttribute : FactAttribute
 {
-    public AndroidEmulatorFactAttribute()
+    public AndroidEmulatorFactAttribute(
+        [CallerFilePath] string? sourceFilePath = null,
+        [CallerLineNumber] int sourceLineNumber = -1)
+        : base(sourceFilePath, sourceLineNumber)
     {
         Timeout = 300000;
         if (!HostProbe.HasAndroid)

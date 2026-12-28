@@ -24,7 +24,7 @@ public sealed class ListingStreamTests : IAsyncLifetime
     private X509Certificate2? _certificate;
     private FtpsServer? _server;
 
-    public async Task InitializeAsync()
+    public async ValueTask InitializeAsync()
     {
         await FtpsTestGate.Start.WaitAsync();
         try
@@ -62,12 +62,12 @@ public sealed class ListingStreamTests : IAsyncLifetime
         }
     }
 
-    public Task DisposeAsync()
+    public ValueTask DisposeAsync()
     {
         _files.Release();
         _server?.Stop();
         _certificate?.Dispose();
-        return Task.CompletedTask;
+        return ValueTask.CompletedTask;
     }
 
     [Fact]

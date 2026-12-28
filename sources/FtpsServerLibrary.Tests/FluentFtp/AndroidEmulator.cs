@@ -11,7 +11,7 @@ public sealed class AndroidEmulatorFixture : IAsyncLifetime
     AdbSocksBridge? _bridge;
     internal ProtocolEndpoint Endpoint { get; private set; } = null!;
 
-    public async Task InitializeAsync()
+    public async ValueTask InitializeAsync()
     {
         var adb = HostProbe.AdbPath ?? HostProbe.FindAdb() ?? throw new InvalidOperationException("adb was not found.");
         var serial = HostProbe.EmulatorSerial ?? throw new InvalidOperationException("No emulator serial.");
@@ -30,10 +30,10 @@ public sealed class AndroidEmulatorFixture : IAsyncLifetime
         };
     }
 
-    public Task DisposeAsync()
+    public ValueTask DisposeAsync()
     {
         _bridge?.Dispose();
-        return Task.CompletedTask;
+        return ValueTask.CompletedTask;
     }
 
     static async Task<AsyncFtpClient> ConnectAsync(AdbSocksBridge bridge, System.Security.Authentication.SslProtocols protocol, string user, string password)

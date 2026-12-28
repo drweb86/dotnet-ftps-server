@@ -19,13 +19,13 @@ NLog.Schema is an XML schema used by the IDE. It is not copied into the publishe
 ## MIT
 
 - **.NET Runtime** 11. Copyright (c) .NET Foundation and Contributors. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Configuration.Abstractions** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.DependencyInjection** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.DependencyInjection.Abstractions** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Logging** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Logging.Abstractions** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Options** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Primitives** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Configuration.Abstractions** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.DependencyInjection** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.DependencyInjection.Abstractions** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Logging** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Logging.Abstractions** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Options** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Primitives** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
 
 ## BSD 2-Clause License text
 

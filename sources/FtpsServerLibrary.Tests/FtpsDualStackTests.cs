@@ -19,7 +19,7 @@ public sealed class FtpsDualStackTests : IAsyncLifetime
     private X509Certificate2? _certificate;
     private FtpsServer? _server;
 
-    public async Task InitializeAsync()
+    public async ValueTask InitializeAsync()
     {
         _root = Path.Combine(Path.GetTempPath(), "ftps-dual-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(_root);
@@ -59,7 +59,7 @@ public sealed class FtpsDualStackTests : IAsyncLifetime
         }
     }
 
-    public Task DisposeAsync()
+    public ValueTask DisposeAsync()
     {
         _server?.Stop();
         _certificate?.Dispose();
@@ -72,7 +72,7 @@ public sealed class FtpsDualStackTests : IAsyncLifetime
         {
         }
 
-        return Task.CompletedTask;
+        return ValueTask.CompletedTask;
     }
 
     [Fact]

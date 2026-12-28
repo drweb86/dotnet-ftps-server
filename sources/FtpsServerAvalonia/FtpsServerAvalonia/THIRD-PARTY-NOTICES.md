@@ -33,27 +33,27 @@ NLog.Schema is an XML schema used by the IDE. It is not copied into the publishe
 - **Avalonia.Win32** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
 - **Avalonia.X11** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
 - **CommunityToolkit.Mvvm** 8.4.2. (c) .NET Foundation and Contributors. All rights reserved. [https://github.com/CommunityToolkit/dotnet](https://github.com/CommunityToolkit/dotnet)
-- **DialogHost.Avalonia** 0.12.3. Copyright © SKProCH. [https://github.com/AvaloniaUtils/DialogHost.Avalonia/](https://github.com/AvaloniaUtils/DialogHost.Avalonia/)
-- **HarfBuzzSharp** 8.3.1.3. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
-- **HarfBuzzSharp.NativeAssets.Linux** 8.3.1.3. © Microsoft Corporation. All rights reserved.
-- **HarfBuzzSharp.NativeAssets.macOS** 8.3.1.3. © Microsoft Corporation. All rights reserved.
-- **HarfBuzzSharp.NativeAssets.WebAssembly** 8.3.1.3. © Microsoft Corporation. All rights reserved.
-- **HarfBuzzSharp.NativeAssets.Win32** 8.3.1.3. © Microsoft Corporation. All rights reserved.
+- **DialogHost.Avalonia** 0.12.4. Copyright © SKProCH. [https://github.com/AvaloniaUtils/DialogHost.Avalonia/](https://github.com/AvaloniaUtils/DialogHost.Avalonia/)
+- **HarfBuzzSharp** 15.0.0.100. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
+- **HarfBuzzSharp.NativeAssets.Linux** 15.0.0.100. © Microsoft Corporation. All rights reserved.
+- **HarfBuzzSharp.NativeAssets.macOS** 15.0.0.100. © Microsoft Corporation. All rights reserved.
+- **HarfBuzzSharp.NativeAssets.WebAssembly** 15.0.0.100. © Microsoft Corporation. All rights reserved.
+- **HarfBuzzSharp.NativeAssets.Win32** 15.0.0.100. © Microsoft Corporation. All rights reserved.
 - **MessageBox.Avalonia** 12.1.0. Copyright © Lary. [https://github.com/CreateLab/MessageBox.Avalonia](https://github.com/CreateLab/MessageBox.Avalonia)
-- **MicroCom.Runtime** 0.11.6. Copyright 2021 © Nikita Tsukanov.
-- **Microsoft.Extensions.Configuration.Abstractions** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.DependencyInjection** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.DependencyInjection.Abstractions** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Logging** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Logging.Abstractions** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Options** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
-- **Microsoft.Extensions.Primitives** 11.0.0. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **MicroCom.Runtime** 0.11.7. Copyright 2021 © Nikita Tsukanov.
+- **Microsoft.Extensions.Configuration.Abstractions** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.DependencyInjection** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.DependencyInjection.Abstractions** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Logging** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Logging.Abstractions** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Options** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
+- **Microsoft.Extensions.Primitives** 11.0.1. © Microsoft Corporation. All rights reserved. [https://dot.net/](https://dot.net/)
 - **SkiaSharp** 3.119.4. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
 - **SkiaSharp.NativeAssets.Linux** 3.119.4. © Microsoft Corporation. All rights reserved.
 - **SkiaSharp.NativeAssets.macOS** 3.119.4. © Microsoft Corporation. All rights reserved.
 - **SkiaSharp.NativeAssets.WebAssembly** 3.119.4. © Microsoft Corporation. All rights reserved.
 - **SkiaSharp.NativeAssets.Win32** 3.119.4. © Microsoft Corporation. All rights reserved.
-- **Tmds.DBus.Protocol** 0.94.1. Tom Deseyn.
+- **Tmds.DBus.Protocol** 0.95.2. Tom Deseyn.
 
 ## Desktop build also includes
 

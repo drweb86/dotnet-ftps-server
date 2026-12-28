@@ -2,12 +2,13 @@
 (unpublished)
 
 ## Changes
-- Avalonia 12.2.2 with the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. The Avalonia third-party notice lists those versions.
-- Tests: Microsoft.NET.Test.Sdk 18.13.0 and xunit.runner.visualstudio 4.0.2. coverlet.collector 10.1.1, NLog 6.2.2, and NLog.Extensions.Logging 6.3.0 stay as they are.
-- Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, and AndroidX Core KTX 1.20.0. Lifecycle 2.11.1, Activity Compose 1.13.0, coroutines 1.11.0, DocumentFile 1.1.0, and Bouncy Castle PKIX 1.87 stay as they are. Compose needs compileSdk 37.2 and minSdk 24, so Android 6.0 is no longer supported. The third-party notice lists the APK libraries.
+- Avalonia 12.2.2 with the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against. DialogHost.Avalonia is 0.12.4, HarfBuzzSharp is 15.0.0.100, Tmds.DBus.Protocol is 0.95.2, and Microsoft.Extensions.Logging and Microsoft.Extensions.DependencyInjection are 11.0.1. The Console, Windows, and Avalonia third-party notices list those versions.
+- Tests: xunit.v3 4.0.4 replaces the deprecated xunit 2.9.3 package. Microsoft.NET.Test.Sdk 18.13.0 and xunit.runner.visualstudio 4.0.2 stay. coverlet.collector 10.1.1, NLog 6.2.2, and NLog.Extensions.Logging 6.3.0 stay as they are.
+- Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, AndroidX Core KTX 1.20.0, Activity Compose 1.13.1, and Build Tools 37.0.0. Lifecycle 2.11.1, coroutines 1.11.0, DocumentFile 1.1.0, and Bouncy Castle PKIX 1.87 stay as they are. Compose needs compileSdk 37.2 and minSdk 24, so Android 6.0 is no longer supported. The third-party notice lists the APK libraries.
 
 ## Bug Fixes
 - Linux: the Ubuntu installer and the Debian and Arch packages depend on a color emoji font, so the window icons can fall back to it.
+- Linux source installer: uses a private cache directory, validates the release version, builds as the invoking user, and installs the published files with sudo. Package installation no longer stops at the apt confirmation prompt when the script is run with `wget ... | bash`, and Ubuntu 26.04 `/tmp` quota limits do not stop the install.
 - Linux: settings secrets and the generated certificate password are encrypted with a per-user key file instead of a key derived from world-readable machine-id. Existing files are rewritten on first read after the update.
 
 # 2026.11.13

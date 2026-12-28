@@ -25,7 +25,7 @@ public sealed class FtpsServerOperationsTests : IAsyncLifetime
     private X509Certificate2? _certificate;
     private FtpsServer? _server;
 
-    public async Task InitializeAsync()
+    public async ValueTask InitializeAsync()
     {
         _writeRoot = Path.Combine(Path.GetTempPath(), "ftps-ops-" + Guid.NewGuid().ToString("N"));
         _readRoot = Path.Combine(Path.GetTempPath(), "ftps-ops-" + Guid.NewGuid().ToString("N"));
@@ -86,13 +86,13 @@ public sealed class FtpsServerOperationsTests : IAsyncLifetime
         }
     }
 
-    public Task DisposeAsync()
+    public ValueTask DisposeAsync()
     {
         _server?.Stop();
         _certificate?.Dispose();
         TryDelete(_writeRoot);
         TryDelete(_readRoot);
-        return Task.CompletedTask;
+        return ValueTask.CompletedTask;
     }
 
     [Fact]

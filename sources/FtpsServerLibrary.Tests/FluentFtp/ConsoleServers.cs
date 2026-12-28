@@ -13,13 +13,13 @@ public sealed class WindowsConsoleFixture : IAsyncLifetime
     string _root = "";
     internal ProtocolEndpoint Endpoint { get; private set; } = null!;
 
-    public Task InitializeAsync() => StartAsync(linux: false);
+    public async ValueTask InitializeAsync() => await StartAsync(linux: false);
 
-    public Task DisposeAsync()
+    public ValueTask DisposeAsync()
     {
         _process?.Dispose();
         TryDelete(_root);
-        return Task.CompletedTask;
+        return ValueTask.CompletedTask;
     }
 
     internal async Task StartAsync(bool linux)
@@ -103,14 +103,14 @@ public sealed class LinuxConsoleFixture : IAsyncLifetime
 
     internal ProtocolEndpoint Endpoint => _inner.Endpoint;
 
-    public async Task InitializeAsync()
+    public async ValueTask InitializeAsync()
     {
         if (!HostProbe.WslResponds)
             return;
         await _inner.StartAsync(linux: true);
     }
 
-    public Task DisposeAsync() => _inner.DisposeAsync();
+    public ValueTask DisposeAsync() => _inner.DisposeAsync();
 }
 
 static class WindowsConsole

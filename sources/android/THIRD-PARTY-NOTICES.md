@@ -11,7 +11,7 @@ Debug-only tooling (Compose UI tooling) is not part of the release build and is 
 - **Kotlin standard library** 2.5.0. Copyright © JetBrains. [https://github.com/JetBrains/kotlin](https://github.com/JetBrains/kotlin)
 - **kotlinx-coroutines-android** 1.11.0. Copyright © JetBrains. [https://github.com/Kotlin/kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines)
 - **AndroidX Compose** (UI, Material3, Material icons), versions selected by Compose BOM 2026.12.00. Copyright © The Android Open Source Project. [https://developer.android.com/jetpack/compose](https://developer.android.com/jetpack/compose)
-- **AndroidX Activity Compose** 1.13.0. Copyright © The Android Open Source Project.
+- **AndroidX Activity Compose** 1.13.1. Copyright © The Android Open Source Project.
 - **AndroidX Lifecycle** 2.11.1 (runtime, ViewModel, ViewModel Compose, service). Copyright © The Android Open Source Project.
 - **AndroidX Core KTX** 1.20.0. Copyright © The Android Open Source Project.
 - **AndroidX DocumentFile** 1.1.0. Copyright © The Android Open Source Project.
