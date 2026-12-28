@@ -156,6 +156,7 @@ DESKTOP
         --depends libstdc++6 \
         --depends libx11-6 \
         --depends libfontconfig1 \
+        --depends fonts-noto-color-emoji \
         -p "$OUTPUT_DIR/ftpsserver_${version}_linux_${deb_arch}.deb" \
         usr
 
@@ -178,6 +179,7 @@ DESKTOP
         --depends gcc-libs \
         --depends libx11 \
         --depends fontconfig \
+        --depends noto-fonts-emoji \
         -p "$OUTPUT_DIR/ftpsserver_${version}_linux_${pkg_arch}.pkg.tar.zst" \
         usr
 

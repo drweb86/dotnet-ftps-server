@@ -26,7 +26,7 @@ echo
 wget https://dot.net/v1/dotnet-install.sh -O /tmp/dotnet-install.sh
 chmod +x /tmp/dotnet-install.sh
 /tmp/dotnet-install.sh --channel 11.0
-sudo apt install dbus-x11
+sudo apt install dbus-x11 fonts-noto-color-emoji
 
 echo
 echo Cleaning installation directories

@@ -1,4 +1,4 @@
-# 2026.12.23
+# 2026.12.28
 (unpublished)
 
 ## Changes
@@ -7,6 +7,7 @@
 - Android: Kotlin 2.5.0, Android Gradle Plugin 9.5.3, Gradle 9.9.4, Compose BOM 2026.12.00, and AndroidX Core KTX 1.20.0. Lifecycle 2.11.1, Activity Compose 1.13.0, coroutines 1.11.0, DocumentFile 1.1.0, and Bouncy Castle PKIX 1.87 stay as they are. Compose needs compileSdk 37.2 and minSdk 24, so Android 6.0 is no longer supported. The third-party notice lists the APK libraries.
 
 ## Bug Fixes
+- Linux: the Ubuntu installer and the Debian and Arch packages depend on a color emoji font, so the window icons can fall back to it.
 - Linux: settings secrets and the generated certificate password are encrypted with a per-user key file instead of a key derived from world-readable machine-id. Existing files are rewritten on first read after the update.
 
 # 2026.11.13

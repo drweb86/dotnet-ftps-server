@@ -95,7 +95,7 @@ Tarball [look for asset linux_amd64.tar.gz and linux_arm64.tar.gz](https://githu
 
 `sudo tar -C / -xzf ftpsserver_*_linux_*.tar.gz`
 
-The tarball unpacks into `/usr`. The system needs glibc, libstdc++, libX11, and fontconfig.
+The tarball unpacks into `/usr`. The system needs glibc, libstdc++, libX11, fontconfig, and a color emoji font such as Noto Color Emoji.
 
 After installation for linux, the following commands are available: **`ftps-server-ui`** — graphical user interface; **`ftps-server`** — console tool.
 
